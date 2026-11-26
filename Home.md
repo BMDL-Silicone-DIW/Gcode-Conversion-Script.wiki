@@ -2,9 +2,9 @@
 
 :wave: Welcome to the `Gcode-Conversion-Script` wiki!
 
-This wiki contains more detailed information about the conversion script codebase, including parameter clarification, code explanation, etc.
+This wiki provides developer reference and design explanations for the conversion script, including conversion parameters, workflow assumptions, and supported behavior. Installation and a quick-start example are in the [repository README](https://github.com/BMDL-Silicone-DIW/Gcode-Conversion-Script#readme).
 
-:hourglass: This wiki is still under development. Feel free to contribute to this wiki by adding a page! Also, do not forget to **add a link to the [side bar](./_Sidebar.md)**!
+:hourglass: This wiki is still under development. New pages should be linked from `_Sidebar.md`.
 
 ---
 
@@ -23,4 +23,4 @@ This section is for potential developers and contributors of this wiki.
 
 ### Page File Organization
 
-Since local file tree structure won't affect display of wiki on Github, we can, in the local repo for wiki, collect all the page Markdown files from the same chapter into a separate folder, or adopt any other structured form.
+Local folders may group related Markdown files, but do not create a chapter hierarchy in the published sidebar. Give each page a unique filename (reserve `Home.md` for the wiki landing page), and use published wiki page URLs for navigation rather than local folder paths. The [GitHub wiki filename reference](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages#about-wiki-filenames) explains how filenames determine page titles.
